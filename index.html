@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KnowRead · share and read</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="container header-row">
+            <a class="logo" href="index.html">Know<span>Read</span></a>
+            <nav aria-label="Main">
+                <a class="current" href="index.html" aria-current="page">Home</a>
+                <a href="books.html">Books</a>
+                <a href="reviews.html">Reader Reviews</a>
+                <a href="suggest.html">Suggest a Book</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="container">
+        <!-- Editor's pick -->
+        <section class="feature">
+            <div class="intro">
+                <p class="eyebrow">Editor’s pick</p>
+                <h1>Journey to<br>the West</h1>
+                <p class="author">Wu Cheng’en</p>
+            </div>
+            <img class="cover" src="images/monkey.jpg" alt="Chinese edition of Journey to the West by Wu Cheng’en">
+            <div class="description">
+                <p>A monk bound for India. A monkey who defied Heaven. One long road west.</p>
+                <a class="button" href="books.html#monkey">Explore book <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <!-- Selected titles -->
+        <section class="selection">
+            <div class="section-heading">
+                <h2>More to discover</h2>
+                <a href="books.html">View all books <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="shelf">
+                <a href="books.html#stone">
+                    <img class="cover" src="images/stone.jpg" alt="Dream of the Red Chamber by Cao Xueqin and Gao E">
+                </a>
+                <a href="books.html#solitude">
+                    <img class="cover" src="images/solitude.jpg" alt="One Hundred Years of Solitude by Gabriel García Márquez">
+                </a>
+                <a href="books.html#tales">
+                    <img class="cover" src="images/tales.jpg" alt="Strange Tales from a Chinese Studio by Pu Songling">
+                </a>
+                <a href="books.html#snow">
+                    <img class="cover" src="images/snow.jpg" alt="Snow Country by Yasunari Kawabata">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="container">KnowRead · share and read</p>
+    </footer>
+</body>
+</html>
