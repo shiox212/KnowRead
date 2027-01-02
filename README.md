@@ -3,8 +3,6 @@
 A static English-language book recommendation website built with semantic HTML5, external CSS3 (Flexbox, CSS Grid, Custom Properties, and Media Queries), and vanilla JavaScript.
 
 - **Live Website:** https://shiox212.github.io/KnowRead/
-- **Course:** Web Application Development: The Static Web (ZJNU2008)
-- **Student ID:** 202432110225
 
 ## Pages
 
